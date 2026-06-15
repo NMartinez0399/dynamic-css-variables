@@ -4,7 +4,12 @@ Has added backend to store username and password for security testing.
 Utilizes bcrypt and jsonwebtoken to create hash for password.
 
 ### Dependencies
-bcrypt cors dotenv express jsonwebtoken Node.js
+- bcrypt
+- cors
+- dotenv
+- express
+- jsonwebtoken
+- Node.js
 
 ### How to start
 In terminal type "npm start"
