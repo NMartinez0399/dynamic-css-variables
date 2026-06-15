@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dynamic CSS Variables Demo</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1>Dynamic CSS Variables Demo</h1>
+
+        <div id="container">
+            <form>
+                <div class="box">
+                    <div class="email">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" required aria-invalid="false" aria-describedby="username-error">
+                        <span id="username-error" role="alert"></span>
+                    </div>
+                    <div class="password">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required aria-invalid="false" aria-describedby="password-error">
+                        <span id="password-error" role="alert"></span>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <button type="button" onClick="clearForm()">Cancel</button>
+                    <button type="submit" id="loginBtn">Login</button>
+
+                    <div id="result" role="alert"></div>
+                </div>
+            </form>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
